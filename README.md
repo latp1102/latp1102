@@ -76,13 +76,16 @@
 
 ---
 
-## 📊 GitHub Statistics & Achievements
+
+## 📊 GitHub Statistics & Activity
 
 <p align="center">
-  <img src="./assets/github-stats.svg" width="100%" alt="GitHub Statistics & Achievements" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=latp1102&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=latp1102&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="175" alt="Top Languages" />
 </p>
+
 <p align="center">
-  <img src="./assets/github-langs.svg" width="100%" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=latp1102&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
 </p>
 
 ---
